@@ -1,0 +1,21 @@
+Wiki de Ratatouille!
+
+**Nombre del grupo de trabajo:** _Stark Mobile_
+
+**Nombre del proyecto** _Ratatouille_
+
+***
+
+**Integrantes:**
+* Juan Pablo Peñaloza
+* David Molano
+* Pedro Escobar
+* Johan Murillo
+* William Baquero
+
+***
+
+![](https://www.disneyclips.com/images2/images/june188.gif)
+
+**Información**
+Somos un grupo de estudiantes de la Pontificia Universidad Javeriana, de la asignatura Introducción a la Computación Móvil, cuya idea de proyecto consiste en una aplicación que comunique a chefs y y personas que deseen que les brinden un servicio de cocina en casa, con sus propios ingredientes o los ofrecidos por el chef, permitiendo que cocineros aficionados o experimentados ofrezcan sus servicios para que los clientes tengan una experiencia culinaria ajustada a sus posibilidades.
