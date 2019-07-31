@@ -7,12 +7,11 @@ Wiki de Ratatouille!
 ***
 
 **Integrantes:**
-* Juan Pablo Peñaloza
-* David Molano
-* Pedro Escobar
-* Johan Murillo
 * William Baquero
-
+* Pedro Escobar
+* David Molano
+* Johan Murillo
+* Juan Pablo Peñaloza
 ***
 
 ![](https://www.disneyclips.com/images2/images/june188.gif)
