@@ -21,4 +21,3 @@ Estudiante de noveno semestre de Ingeniería de Sistemas de la Pontificia Univer
 * PHP
 * PYTHON
 
-[Home](https://github.com/webservices1930/ECOTECH/wiki)
