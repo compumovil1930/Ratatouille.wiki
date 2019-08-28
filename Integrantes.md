@@ -1,5 +1,11 @@
-Pedro Escobar
+# Acceso a los integrantes
 
-![](https://i.postimg.cc/hGWP7fxr/PERFIL.jpg)
+[Johan Murillo](https://github.com/compumovil1930/Ratatouille/wiki/Johan-Murillo)
 
-**Biogtrafía: Estudiante de Ingeniería de Sistemas de la Universidad Javeriana, miembro del s**
+[Juan Pablo Peñaloza](https://github.com/compumovil1930/Ratatouille/wiki/Juan-Pablo-Pe%C3%B1aloza)
+
+[William Baquero](https://github.com/compumovil1930/Ratatouille/wiki/William-Baquero)
+
+[David Molano](https://github.com/compumovil1930/Ratatouille/wiki/David-Molano)
+
+[Pedro Escobar](https://github.com/compumovil1930/Ratatouille/wiki/Pedro-Escobar)
