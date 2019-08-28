@@ -7,11 +7,7 @@ Wiki de Ratatouille!
 ***
 
 **Integrantes:**
-* [William Baquero](https://github.com/williamABR)
-* [Pedro Escobar](https://github.com/pedro-escobar)
-* [David Molano](https://github.com/elMolda)
-* [Johan Murillo](https://github.com/johan-smc)
-* [Juan Pablo Peñaloza](https://github.com/juanpa097)
+ [Información de integrantes](https://github.com/compumovil1930/Ratatouille/wiki/Integrantes)
 ***
 
 ![](https://www.disneyclips.com/images2/images/june188.gif)
