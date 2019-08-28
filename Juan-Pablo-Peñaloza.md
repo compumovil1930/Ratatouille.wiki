@@ -20,6 +20,7 @@ Estudiante de Noveno Semestre de Ingenieria de Sistemas, me encuentro cursando e
 </p>
 
 ## Habilidades
+* Flutter
 * Django
 * Angular
 * HTML
