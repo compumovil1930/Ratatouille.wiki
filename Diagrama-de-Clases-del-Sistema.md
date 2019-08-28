@@ -1,1 +1,1 @@
-![](https://i.postimg.cc/PqJFLdD0/Diagrama-de-clases.png)
+![](https://i.postimg.cc/g0mJxCyB/Diagrama-de-clases.png)
