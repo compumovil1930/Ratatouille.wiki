@@ -7,9 +7,9 @@ Wiki de Ratatouille!
 ***
 
 **Integrantes:**
-* William Baquero
+* [William Baquero](https://github.com/williamABR)
 * [Pedro Escobar](https://github.com/pedro-escobar)
-* David Molano
+* [David Molano](https://github.com/elMolda)
 * [Johan Murillo](https://github.com/johan-smc)
 * [Juan Pablo Peñaloza](https://github.com/juanpa097)
 ***
