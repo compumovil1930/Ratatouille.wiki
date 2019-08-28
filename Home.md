@@ -28,17 +28,11 @@ Somos un grupo de estudiantes de la Pontificia Universidad Javeriana, de la asig
 
 [Diagrama CU Ratatouille](https://github.com/compumovil1930/Ratatouille/wiki/Diagrama-de-Casos-de-Uso-del-Sistema)
 
-<p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
-</p>
 
 **Diagrama de Clases**
 
 [Diagrama Clases Ratatouille](https://github.com/compumovil1930/Ratatouille/wiki/Diagrama-de-Clases-del-Sistema)
 
-<p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
-</p>
 
 **Mockups**
 
