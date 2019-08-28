@@ -11,7 +11,7 @@ Wiki de Ratatouille!
 * Pedro Escobar
 * David Molano
 * Johan Murillo
-* Juan Pablo Peñaloza
+* [Juan Pablo Peñaloza](https://github.com/juanpa097)
 ***
 
 ![](https://www.disneyclips.com/images2/images/june188.gif)
