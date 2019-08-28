@@ -26,3 +26,7 @@ Somos un grupo de estudiantes de la Pontificia Universidad Javeriana, de la asig
 **Diagrama de Clases**
 
 [Diagrama Clases Ratatouille](https://github.com/compumovil1930/Ratatouille/wiki/Diagrama-de-Clases-del-Sistema)
+
+**Mockups**
+
+[Mockups Ratatouille](https://github.com/compumovil1930/Ratatouille/wiki/Mockups)
