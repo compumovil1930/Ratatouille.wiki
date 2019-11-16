@@ -1,4 +1,2 @@
 # ERD
-![](https://i.postimg.cc/j53Nzkxs/ERD.jpg)
-# Arquitectura Jetpack
-![](https://i.postimg.cc/gjRVmHpm/Model-Class-Diagram.jpg)
+[![Ratatouille-vpd.jpg](https://i.postimg.cc/0ywp0Cn9/Ratatouille-vpd.jpg)](https://postimg.cc/v4GgQfCK)
