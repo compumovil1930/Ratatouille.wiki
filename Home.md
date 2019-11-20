@@ -37,3 +37,7 @@ Somos un grupo de estudiantes de la Pontificia Universidad Javeriana, de la asig
 **Mockups**
 
 [Mockups Ratatouille](https://github.com/compumovil1930/Ratatouille/wiki/Mockups)
+
+**Presentacion**
+
+[Presentacion Ratatouille](https://github.com/compumovil1930/Ratatouille/wiki/Presentacion)
